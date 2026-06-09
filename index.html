@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="코알누 솔루션 - 물류비를 줄이는 가장 현명한 선택. 해상/항공/내륙운송 및 통관 토탈물류 서비스">
+  <title>코알누 솔루션 | 물류비 절감 파트너</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="#hero" class="logo">
+        <span class="logo__crown" aria-hidden="true">&#9733;</span>
+        <span class="logo__text">
+          <span class="logo__brand">Koalnu</span>
+          <span class="logo__solution">SOLUTION</span>
+        </span>
+        <span class="logo__tagline" data-i18n="logoTagline">물류비 절감 전문, 코알누 솔루션(주)</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="메인 네비게이션">
+        <ul class="nav__list">
+          <li class="nav__item nav__item--has-sub">
+            <a href="#about" class="nav__link" data-i18n="navAbout">회사소개</a>
+            <ul class="nav__sub">
+              <li><a href="#philosophy" data-i18n="navPhilosophy">이념</a></li>
+              <li><a href="#vision" data-i18n="navVision">비전</a></li>
+              <li><a href="#locations" data-i18n="navContact">연락처</a></li>
+              <li><a href="#locations" data-i18n="navDirections">오시는 길</a></li>
+            </ul>
+          </li>
+          <li class="nav__item">
+            <a href="#services" class="nav__link" data-i18n="navServices">서비스영역</a>
+          </li>
+          <li class="nav__item">
+            <a href="#reviews" class="nav__link" data-i18n="navReviews">고객후기</a>
+          </li>
+          <li class="nav__item">
+            <a href="#achievements" class="nav__link" data-i18n="navAchievements">성과</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contact" class="nav__link" data-i18n="navInquiry">견적문의</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="lang-toggle" id="langToggle" aria-label="언어 변경">
+          <span class="lang-toggle__icon" aria-hidden="true">&#127760;</span>
+          <span id="langLabel">KOR</span>
+        </button>
+        <div class="sns-icons">
+          <a href="#" class="sns-icon sns-icon--kakao" aria-label="카카오톡"></a>
+          <a href="#" class="sns-icon sns-icon--blog" aria-label="네이버 블로그"></a>
+          <a href="#" class="sns-icon sns-icon--insta" aria-label="인스타그램"></a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="메뉴 열기" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-overlay" id="navOverlay"></div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <p class="hero__subtitle reveal" data-i18n="heroSubtitle">Smart Logistics, Smart Savings</p>
+        <h1 class="hero__title reveal">
+          <span class="hero__brand">Koalnu</span>
+          <span class="hero__solution">SOLUTION</span>
+        </h1>
+        <p class="hero__desc reveal" data-i18n="heroDesc">물류비를 줄이는 가장 현명한 선택, 코알누 솔루션입니다.</p>
+      </div>
+      <div class="hero__services container">
+        <a href="#service-ocean" class="hero-service reveal">
+          <span class="hero-service__icon" aria-hidden="true">&#9973;</span>
+          <span class="hero-service__label" data-i18n="svcOcean">해상운송</span>
+        </a>
+        <a href="#service-air" class="hero-service reveal">
+          <span class="hero-service__icon" aria-hidden="true">&#9992;</span>
+          <span class="hero-service__label" data-i18n="svcAir">항공운송</span>
+        </a>
+        <a href="#service-inland" class="hero-service reveal">
+          <span class="hero-service__icon" aria-hidden="true">&#128666;</span>
+          <span class="hero-service__label" data-i18n="svcInland">내륙운송</span>
+        </a>
+        <a href="#service-customs" class="hero-service reveal">
+          <span class="hero-service__icon" aria-hidden="true">&#127472;&#127479;</span>
+          <span class="hero-service__label" data-i18n="svcCustoms">통관대행</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow" data-i18n="reviewsEyebrow">CLIENT VOICES</span>
+          <h2 class="section__title" data-i18n="reviewsTitle">고객이 말하는 물류비 절감</h2>
+          <p class="section__desc" data-i18n="reviewsDesc">
+            실제 고객사가 체감한 물류비 절감 사례입니다. 코알누 솔루션과 함께한 변화를 확인해 보세요.
+          </p>
+        </div>
+
+        <div class="reviews__grid">
+          <article class="review-card reveal">
+            <div class="review-card__stars" aria-label="5점 만점">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <span class="review-card__savings" data-i18n="review1Savings">통관 리드타임 5일 → 2일</span>
+            <blockquote class="review-card__quote" data-i18n="review1Quote">
+              "FTA 활용과 HS CODE 재분류로 관세 부담이 크게 줄었습니다. 통관 대기 시간도 절반 이하로 단축되어 재고 회전율이 눈에 띄게 개선됐어요."
+            </blockquote>
+            <footer class="review-card__author">
+              <strong data-i18n="review1Company">수입 식품 유통 A사</strong>
+              <span data-i18n="review1Role">물류팀 과장</span>
+            </footer>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-card__stars" aria-label="5점 만점">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <span class="review-card__savings" data-i18n="review2Savings">FCL 해상운임 18% 절감</span>
+            <blockquote class="review-card__quote" data-i18n="review2Quote">
+              "항로별 최적 선사 매칭 덕분에 운임 협상이 수월해졌습니다. 동일 물량 기준으로 연간 물류비가 18% 이상 절감됐습니다."
+            </blockquote>
+            <footer class="review-card__author">
+              <strong data-i18n="review2Company">제조 수출 B사</strong>
+              <span data-i18n="review2Role">구매팀 팀장</span>
+            </footer>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-card__stars" aria-label="5점 만점">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <span class="review-card__savings" data-i18n="review3Savings">월 240만원 절감</span>
+            <blockquote class="review-card__quote" data-i18n="review3Quote">
+              "소량 화물을 LCL 콘솔로 전환하고 내륙 운송 경로를 최적화한 결과, 월 평균 240만원의 물류비를 절감할 수 있었습니다."
+            </blockquote>
+            <footer class="review-card__author">
+              <strong data-i18n="review3Company">이커머스 C사</strong>
+              <span data-i18n="review3Role">운영 담당자</span>
+            </footer>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-card__stars" aria-label="5점 만점">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <span class="review-card__savings" data-i18n="review4Savings">항공운임 12% 절감</span>
+            <blockquote class="review-card__quote" data-i18n="review4Quote">
+              "긴급 항공 화물의 스페이스 확보와 운임 협상을 동시에 해결해 주셔서, 납기 지연 없이 비용까지 줄일 수 있었습니다."
+            </blockquote>
+            <footer class="review-card__author">
+              <strong data-i18n="review4Company">전자부품 수입 D사</strong>
+              <span data-i18n="review4Role">수입관리 대리</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Achievements -->
+    <section class="section achievements" id="achievements">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow section__eyebrow--light" data-i18n="achievementsEyebrow">OUR RESULTS</span>
+          <h2 class="section__title section__title--light" data-i18n="achievementsTitle">코알누 솔루션이 만든 성과</h2>
+          <p class="section__desc section__desc--light" data-i18n="achievementsDesc">
+            데이터로 증명하는 물류 혁신. 코알누 솔루션은 고객의 물류비 절감을 최우선 목표로 합니다.
+          </p>
+        </div>
+
+        <div class="achievements__stats reveal">
+          <div class="achievement-stat">
+            <span class="achievement-stat__num">15%</span>
+            <span class="achievement-stat__label" data-i18n="statSavings">고객 평균 물류비 절감률</span>
+          </div>
+          <div class="achievement-stat">
+            <span class="achievement-stat__num">180+</span>
+            <span class="achievement-stat__label" data-i18n="statConsulting">물류 컨설팅 수행 건수</span>
+          </div>
+          <div class="achievement-stat">
+            <span class="achievement-stat__num">80+</span>
+            <span class="achievement-stat__label" data-i18n="statPartners">글로벌 파트너 지역</span>
+          </div>
+          <div class="achievement-stat">
+            <span class="achievement-stat__num">2일</span>
+            <span class="achievement-stat__label" data-i18n="statCustoms">통관 리드타임 평균 단축</span>
+          </div>
+        </div>
+
+        <div class="achievements__highlights">
+          <div class="achievement-highlight reveal">
+            <h3 data-i18n="highlight1Title">물류 프로세스 진단 &amp; 원가 절감</h3>
+            <p data-i18n="highlight1Text">
+              코알누 솔루션은 고객사의 현재 물류 프로세스를 정밀 진단합니다. 운임 구조, 통관 절차, 내륙 운송 경로를 분석하여 불필요한 비용을 제거하고, 평균 15%의 물류비 절감을 실현합니다.
+            </p>
+          </div>
+          <div class="achievement-highlight reveal">
+            <h3 data-i18n="highlight2Title">운임 협상 &amp; 최적 루트 설계</h3>
+            <p data-i18n="highlight2Text">
+              80여 개 글로벌 파트너 네트워크를 기반으로 항로별 최적 선사를 매칭합니다. FCL·LCL·항공 화물 모두에서 경쟁력 있는 운임을 확보하여 고객 맞춤 물류 루트를 설계합니다.
+            </p>
+          </div>
+          <div class="achievement-highlight reveal">
+            <h3 data-i18n="highlight3Title">통관 최적화 &amp; 리드타임 단축</h3>
+            <p data-i18n="highlight3Text">
+              HS CODE 정밀 분류, FTA 활용, 검역 대행을 원스톱으로 제공합니다. 통관 리드타임을 평균 2일 단축하여 고객의 재고 비용과 기회 비용을 함께 줄여 드립니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About (simplified) -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about__intro reveal">
+          <span class="section__eyebrow">CREATE SMART LOGISTICS, KOALNU.</span>
+          <h2 class="section__title" data-i18n="aboutTitle">물류비 절감 전문 파트너</h2>
+          <p class="section__desc" data-i18n="aboutDesc">
+            코알누 솔루션은 고객사의 상황에 가장 적합한 맞춤 물류 솔루션을 제공하는 컨설팅 기반 물류 기업입니다.
+          </p>
+        </div>
+
+        <div class="about__columns">
+          <div class="about__col reveal" id="philosophy">
+            <h3 class="about__col-title" data-i18n="philosophyTitle">이념</h3>
+            <p data-i18n="philosophyText">
+              고객의 물류비 절감을 최우선으로 생각합니다. 데이터 기반 진단과 실행력으로 실질적인 성과를 만들어 냅니다.
+            </p>
+          </div>
+          <div class="about__col reveal" id="vision">
+            <h3 class="about__col-title" data-i18n="visionTitle">비전</h3>
+            <p data-i18n="visionText">
+              물류 동반자로서 고객과 함께 성장합니다. 80여 개 글로벌 네트워크로 토탈물류 서비스를 제공합니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow" data-i18n="svcEyebrow">WHAT WE DO</span>
+          <h2 class="section__title" data-i18n="svcTitle">KOALNU'S SERVICE</h2>
+          <p class="section__desc" data-i18n="svcDesc">
+            코알누 솔루션은 고객님의 물류프로세스를 진단하여 원가절감 및 업무개선을 통해 물류 최적화를 실현해 드립니다.
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card reveal" id="service-ocean">
+            <div class="service-card__header">
+              <span class="service-card__icon" aria-hidden="true">&#9973;</span>
+              <div>
+                <h3 class="service-card__title" data-i18n="svcOcean">해상운송</h3>
+                <span class="service-card__en">OCEAN TRAFFIC</span>
+              </div>
+              <button class="service-card__toggle" aria-expanded="false" aria-label="상세 보기">
+                <span class="service-card__toggle-icon">+</span>
+              </button>
+            </div>
+            <p class="service-card__summary" data-i18n="svcOceanSummary">
+              전세계 파트너 네트워크를 통해 고객에게 딱 맞는 수출입 물류 경로와 운임을 찾아드립니다.
+            </p>
+            <div class="service-card__detail">
+              <ul>
+                <li data-i18n="svcOceanD1">FCL/LCL 컨테이너 맞춤 스케줄 및 선사 선정</li>
+                <li data-i18n="svcOceanD2">DRY, RF, FR, OT 등 SPECIAL 컨테이너 서비스</li>
+                <li data-i18n="svcOceanD3">실시간 화물 트래킹 및 FREE TIME 확보</li>
+                <li data-i18n="svcOceanD4">소량 화물 LCL 콘솔 서비스</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card reveal" id="service-air">
+            <div class="service-card__header">
+              <span class="service-card__icon" aria-hidden="true">&#9992;</span>
+              <div>
+                <h3 class="service-card__title" data-i18n="svcAir">항공운송</h3>
+                <span class="service-card__en">AIR FREIGHT</span>
+              </div>
+              <button class="service-card__toggle" aria-expanded="false" aria-label="상세 보기">
+                <span class="service-card__toggle-icon">+</span>
+              </button>
+            </div>
+            <p class="service-card__summary" data-i18n="svcAirSummary">
+              다년간의 노하우를 바탕으로 긴급 항공화물의 신속·안전 운송 서비스를 제공합니다.
+            </p>
+            <div class="service-card__detail">
+              <ul>
+                <li data-i18n="svcAirD1">24시간 365일 대응 체계</li>
+                <li data-i18n="svcAirD2">항공사와의 긴밀한 관계를 통한 가격 경쟁력</li>
+                <li data-i18n="svcAirD3">지속적인 TRACKING SERVICE 풀가동</li>
+                <li data-i18n="svcAirD4">긴급 화물 신속·정확·안전 운송</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card reveal" id="service-inland">
+            <div class="service-card__header">
+              <span class="service-card__icon" aria-hidden="true">&#128666;</span>
+              <div>
+                <h3 class="service-card__title" data-i18n="svcInland">내륙운송</h3>
+                <span class="service-card__en">INLAND TRAFFIC</span>
+              </div>
+              <button class="service-card__toggle" aria-expanded="false" aria-label="상세 보기">
+                <span class="service-card__toggle-icon">+</span>
+              </button>
+            </div>
+            <p class="service-card__summary" data-i18n="svcInlandSummary">
+              화물 형태와 조건에 맞는 적합한 운송 방법으로 신속·정확한 내륙운송을 제공합니다.
+            </p>
+            <div class="service-card__detail">
+              <ul>
+                <li data-i18n="svcInlandD1">카고트럭(1톤~25톤) 화물별 적합 트럭 컨설팅</li>
+                <li data-i18n="svcInlandD2">콘솔트럭 및 트레일러 내륙운송</li>
+                <li data-i18n="svcInlandD3">평판, 로우베드, 덤프, 저상샷시 트레일러</li>
+                <li data-i18n="svcInlandD4">중량물·위험물·BULK 화물 전문 운송</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card reveal" id="service-customs">
+            <div class="service-card__header">
+              <span class="service-card__icon" aria-hidden="true">&#128203;</span>
+              <div>
+                <h3 class="service-card__title" data-i18n="svcCustoms">통관대행</h3>
+                <span class="service-card__en">IMPORT &amp; EXPORT</span>
+              </div>
+              <button class="service-card__toggle" aria-expanded="false" aria-label="상세 보기">
+                <span class="service-card__toggle-icon">+</span>
+              </button>
+            </div>
+            <p class="service-card__summary" data-i18n="svcCustomsSummary">
+              전문 관세사를 통해 신속하고 정확한 수출입통관 서비스를 제공합니다.
+            </p>
+            <div class="service-card__detail">
+              <ul>
+                <li data-i18n="svcCustomsD1">HS CODE 선별 및 관세율 확인 대행</li>
+                <li data-i18n="svcCustomsD2">관세 환급 서비스 및 FTA 상담</li>
+                <li data-i18n="svcCustomsD3">세관검사 시 신속·유연한 통관처리</li>
+                <li data-i18n="svcCustomsD4">식품·식물·축산·동물·수산물 검역 대행</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Locations -->
+    <section class="section locations" id="locations">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title" data-i18n="locationsTitle">코알누 솔루션(주)</h2>
+          <p class="section__desc" data-i18n="locationsSubtitle">
+            해상/항공/내륙운송 + 통관/검역대행 + 포장/보관 토탈물류서비스
+          </p>
+        </div>
+        <div class="locations__grid">
+          <div class="location-card reveal">
+            <h3 data-i18n="busanOffice">코알누 솔루션(주) 부산본사</h3>
+            <ul>
+              <li><strong>A</strong> 부산광역시 해운대구 센텀중앙로 97, A동 307호</li>
+              <li><strong>T</strong> 051-700-2020</li>
+              <li><strong>F</strong> 051-700-2021</li>
+            </ul>
+          </div>
+          <div class="location-card reveal">
+            <h3 data-i18n="seoulOffice">코알누 솔루션(주) 서울지사</h3>
+            <ul>
+              <li><strong>A</strong> 서울특별시 중구 을지로 100, 8층</li>
+              <li><strong>T</strong> 02-700-3030</li>
+              <li><strong>F</strong> 02-700-3031</li>
+            </ul>
+          </div>
+        </div>
+        <div class="locations__contact reveal">
+          <p><strong>E-MAIL</strong> info@koalnu-solution.co.kr</p>
+          <p><strong data-i18n="smsInquiry">문자문의</strong> 010-7000-2020</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title" data-i18n="contactTitle">온라인 문의하기</h2>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="company" data-i18n="formCompany">업체명</label>
+            <input type="text" id="company" name="company" placeholder="업체명을 입력해주세요." data-i18n-placeholder="formCompanyPh" required>
+            <span class="form-error" id="companyError"></span>
+          </div>
+          <div class="form-group">
+            <label for="name" data-i18n="formName">담당자</label>
+            <input type="text" id="name" name="name" placeholder="담당자 성함을 입력해주세요." data-i18n-placeholder="formNamePh" required>
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email" data-i18n="formEmail">이메일</label>
+            <input type="email" id="email" name="email" placeholder="담당자 이메일을 입력해주세요." data-i18n-placeholder="formEmailPh" required>
+            <span class="form-error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone" data-i18n="formPhone">연락처</label>
+            <input type="tel" id="phone" name="phone" placeholder="연락처를 입력해주세요." data-i18n-placeholder="formPhonePh" required>
+            <span class="form-error" id="phoneError"></span>
+          </div>
+          <div class="form-group form-group--full">
+            <label for="message" data-i18n="formMessage">내용</label>
+            <textarea id="message" name="message" rows="5" placeholder="내용을 입력해주세요." data-i18n-placeholder="formMessagePh" required></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <div class="form-group form-group--full">
+            <div class="demo-notice" data-i18n="demoNotice">데모 버전 — 실제 문의는 info@koalnu-solution.co.kr 로 연락해 주세요.</div>
+          </div>
+          <button type="submit" class="btn btn--primary" data-i18n="formSubmit">문의하기</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h4>코알누 솔루션(주)</h4>
+          <ul>
+            <li data-i18n="footerCEO">대표 : 김도윤, 이서연</li>
+            <li>E-mail : info@koalnu-solution.co.kr</li>
+            <li data-i18n="footerBiz">사업자등록번호 : 123-45-67890</li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footerBusan">부산본사</h4>
+          <ul>
+            <li>부산광역시 해운대구 센텀중앙로 97, A동 307호</li>
+            <li>T : 051-700-2020 / F : 051-700-2021</li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footerSeoul">서울지사</h4>
+          <ul>
+            <li>서울특별시 중구 을지로 100, 8층</li>
+            <li>T : 02-700-3030 / F : 02-700-3031</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <button class="footer__link" data-modal="terms" data-i18n="footerTerms">이용약관</button>
+        <button class="footer__link" data-modal="privacy" data-i18n="footerPrivacy">개인정보처리방침</button>
+        <span>&copy;2026 Koalnu Solution Corporation</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fab" id="fab">
+    <button class="fab__main" id="fabToggle" aria-label="빠른 메뉴">
+      <span class="fab__main-icon">&#128269;</span>
+    </button>
+    <div class="fab__menu" id="fabMenu">
+      <button class="fab__item" id="fabSearch" aria-label="검색" title="검색">
+        <span>&#128269;</span>
+      </button>
+      <button class="fab__item" id="fabEmail" aria-label="문의하기" title="문의하기">
+        <span>&#9993;</span>
+      </button>
+      <button class="fab__item" id="fabMap" aria-label="오시는 길" title="오시는 길">
+        <span>&#128205;</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="search-panel__inner">
+      <input type="search" id="searchInput" placeholder="섹션 검색..." data-i18n-placeholder="searchPh" aria-label="섹션 검색">
+      <button class="search-panel__close" id="searchClose" aria-label="검색 닫기">&times;</button>
+      <ul class="search-results" id="searchResults"></ul>
+    </div>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__content" role="dialog" aria-modal="true">
+      <button class="modal__close" id="modalClose" aria-label="닫기">&times;</button>
+      <h3 class="modal__title" id="modalTitle"></h3>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
